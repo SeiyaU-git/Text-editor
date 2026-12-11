@@ -1,0 +1,2 @@
+This project does not run corectly when opening directly, the features this program uses requires the program to be locally ran and hosted via a live server.
+You can do this via VS code, or other such programs.
